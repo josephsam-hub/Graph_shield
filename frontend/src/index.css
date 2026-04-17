@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-graphshield-navy text-white;
+  }
+}
+
+@layer components {
+  .risk-badge-high {
+    @apply bg-red-500 text-white px-2 py-1 rounded-full text-xs font-bold;
+  }
+  
+  .risk-badge-medium {
+    @apply bg-amber-500 text-white px-2 py-1 rounded-full text-xs font-bold;
+  }
+  
+  .risk-badge-low {
+    @apply bg-gray-500 text-white px-2 py-1 rounded-full text-xs font-bold;
+  }
+  
+  .progress-bar-high {
+    @apply bg-red-500;
+  }
+  
+  .progress-bar-medium {
+    @apply bg-amber-500;
+  }
+  
+  .progress-bar-low {
+    @apply bg-green-500;
+  }
+}
